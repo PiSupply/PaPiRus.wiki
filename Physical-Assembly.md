@@ -15,7 +15,7 @@ The screen connects via a ribbon cable on the edge of the circuit board and bend
 ###Assembly
 The hat requires a Pi B+, A+ or 2B.  If you don't have the 40 pins on the board, you likely have an A which is not supported.  The pogo pin is listed as optional, but I don't know what that means.  It appears to be installed between the two boards.  Here is a photo of one fully assembled so you can see where it goes.
 
-[Gizmag Review](http://www.gizmag.com/papirus-e-ink-display-raspberry-pi/37628/pictures#2)
+[Gizmag Review](http://www.gizmag.com/papirus-e-ink-display-raspberry-pi/37628/pictures#3)
 
 The plastic bolts and screws hold the board in place and attach it to the Pi.  The double stick tape holds the screen in place below the buttons.  
 

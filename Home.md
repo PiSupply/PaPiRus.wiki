@@ -1,6 +1,6 @@
 Welcome to the PaPiRus wiki!
 
 ##Table of Contents
-*[Physical Assembly](Physical Assembly)
-*[Pi-Supply Product Page](https://www.pi-supply.com/product/papirus-epaper-eink-screen-hat-for-raspberry-pi/?v=7516fd43adaa)
-*[Original Kickstarter](https://www.kickstarter.com/projects/pisupply/papirus-the-epaper-screen-hat-for-your-raspberry-p/comments)
+* [Physical Assembly](Physical Assembly)
+* [Pi-Supply Product Page](https://www.pi-supply.com/product/papirus-epaper-eink-screen-hat-for-raspberry-pi/?v=7516fd43adaa)
+* [Original Kickstarter](https://www.kickstarter.com/projects/pisupply/papirus-the-epaper-screen-hat-for-your-raspberry-p/comments)

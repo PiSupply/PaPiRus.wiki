@@ -1,3 +1,4 @@
 Welcome to the PaPiRus wiki!
 
-<Physical Assembly>
+Table of Contents
+[Physical Assembly](Physical Assembly)

@@ -8,3 +8,4 @@
 
 * Install the PaPiRus Codebase
 
+[Software Readme](https://github.com/PiSupply/PaPiRus/blob/master/README.md)

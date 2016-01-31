@@ -14,11 +14,16 @@ sudo apt-get upgrade```
 * If you are having problems with SPI or EPD
 
 If you are using one of the sample programs, change
+
 ``` from EPD import EPD ```
+
 to
+
 ``` from papirus import Papirus as EPD```
 
+
 Also, enable SPI using the advanced settings of raspiconfig
+
 ```sudo raspi-config```
 
 If you are getting any errors relating to indentation, just open the referenced file and correct it.

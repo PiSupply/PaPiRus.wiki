@@ -27,3 +27,5 @@ Also, enable SPI using the advanced settings of raspiconfig
 ```sudo raspi-config```
 
 If you are getting any errors relating to indentation, just open the referenced file and correct it.
+
+[More Help](http://frederickvandenbosch.be/?p=1483)
